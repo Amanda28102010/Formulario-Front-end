@@ -1,0 +1,76 @@
+
+main{
+    background: #FFFFFF;
+    background: -moz-radial-gradient(center, #FFFFFF 0%, #B46BFF 50%, #FFFFFF 100%);
+    background: -webkit-radial-gradient(center, #FFFFFF 0%, #B46BFF 50%, #FFFFFF 100%);
+    background: radial-gradient(ellipse at center, #FFFFFF 0%, #B46BFF 50%, #FFFFFF 100%);
+    -webkit-box-shadow: 8px 6px 9px 1px #c369ff; 
+
+    box-shadow: 8px 6px 9px 1px #9b33fc;
+
+    text-shadow: #FFF 0px 0px 5px, #FFF 0px 0px 10px, #FFF 0px 0px 15px, #9900ff 0px 0px 20px, #b700e5 0px 0px 30px, #8000ff 0px 0px 40px, #8000ff 0px 0px 50px, #5d00fe 0px 0px 75px, 40px 40px 0px rgba(156,0,255,0);
+
+    font-family: "Comic Sans MS", cursive, sans-serif;
+font-size: 22px;
+letter-spacing: 1.4px;
+word-spacing: -5px;
+color: #ffffff;
+font-weight: 700;
+text-decoration: none;
+font-style: italic;
+font-variant: normal;S
+text-transform: lowercase;
+
+}
+
+#nome{
+    font-family: Georgia, serif;
+    font-size: 14px;
+    letter-spacing: 2px;
+    word-spacing: 2px;
+    color: #ffffff;
+    font-weight: 400;
+    text-decoration: none;
+    font-style: normal;
+    font-variant: normal;
+    text-transform: none;
+    background-color:#B46BFF
+}
+
+#email{
+    font-family: Georgia, serif;
+    font-size: 14px;
+    letter-spacing: 2px;
+    word-spacing: 2px;
+    color: #ffffff;
+    font-weight: 400;
+    text-decoration: none;
+    font-style: normal;
+    font-variant: normal;
+    text-transform: none;
+    background-color: #9c4afb;
+}
+
+#idade{
+    font-family: Georgia, serif;
+font-size: 14px;
+letter-spacing: 2px;
+word-spacing: 2px;
+color: #ffffff;
+font-weight: 400;
+text-decoration: none;
+font-style: normal;
+font-variant: normal;
+text-transform: none;
+    background-color: #8525C5;s
+}
+
+
+
+.label_form{
+color: #ffffff;
+}
+
+#footer{
+    color: #9900ff;
+}
